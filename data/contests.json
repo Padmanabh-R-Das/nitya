@@ -1,31 +1,31 @@
 {
  "v": 1,
- "fetchedAt": "2026-12-06T07:44:59.821Z",
+ "fetchedAt": "2026-12-06T20:40:18.133Z",
  "sources": {
   "cf": {
    "ok": true,
-   "n": 4,
-   "at": "2026-12-06T07:44:59.821Z"
+   "n": 5,
+   "at": "2026-12-06T20:40:18.133Z"
   },
   "lc": {
    "ok": true,
    "n": 1,
-   "at": "2026-12-06T07:44:59.821Z"
+   "at": "2026-12-06T20:40:18.133Z"
   },
   "cc": {
    "ok": true,
    "n": 5,
-   "at": "2026-12-06T07:44:59.821Z"
+   "at": "2026-12-06T20:40:18.133Z"
   },
   "ac": {
    "ok": true,
    "n": 6,
-   "at": "2026-12-06T07:44:59.821Z"
+   "at": "2026-12-06T20:40:18.133Z"
   },
   "hr": {
    "ok": true,
    "n": 1,
-   "at": "2026-12-06T07:44:59.821Z"
+   "at": "2026-12-06T20:40:18.133Z"
   }
  },
  "contests": [
@@ -108,6 +108,16 @@
    "url": "https://leetcode.com/contest/weekly-contest-532",
    "rated": true,
    "div": "weekly"
+  },
+  {
+   "p": "cf",
+   "id": "cf2296",
+   "name": "2026-2027 ICPC, NERC, Northern Eurasia Finals (Unrated, Online Mirror, ICPC Rules, Teams Preferred)",
+   "start": "2026-12-13T08:05:00.000Z",
+   "dur": 300,
+   "url": "https://codeforces.com/contests/2296",
+   "rated": false,
+   "div": "other"
   },
   {
    "p": "ac",
