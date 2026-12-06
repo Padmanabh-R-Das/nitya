@@ -1,44 +1,34 @@
 {
  "v": 1,
- "fetchedAt": "2026-12-05T20:39:28.269Z",
+ "fetchedAt": "2026-12-06T07:44:59.821Z",
  "sources": {
   "cf": {
    "ok": true,
    "n": 4,
-   "at": "2026-12-05T20:39:28.269Z"
+   "at": "2026-12-06T07:44:59.821Z"
   },
   "lc": {
    "ok": true,
    "n": 1,
-   "at": "2026-12-05T20:39:28.269Z"
+   "at": "2026-12-06T07:44:59.821Z"
   },
   "cc": {
    "ok": true,
    "n": 5,
-   "at": "2026-12-05T20:39:28.269Z"
+   "at": "2026-12-06T07:44:59.821Z"
   },
   "ac": {
    "ok": true,
    "n": 6,
-   "at": "2026-12-05T20:39:28.269Z"
+   "at": "2026-12-06T07:44:59.821Z"
   },
   "hr": {
    "ok": true,
    "n": 1,
-   "at": "2026-12-05T20:39:28.269Z"
+   "at": "2026-12-06T07:44:59.821Z"
   }
  },
  "contests": [
-  {
-   "p": "lc",
-   "id": "lc-weekly-contest-531",
-   "name": "Weekly Contest 531",
-   "start": "2026-12-06T02:30:00.000Z",
-   "dur": 90,
-   "url": "https://leetcode.com/contest/weekly-contest-531",
-   "rated": true,
-   "div": "weekly"
-  },
   {
    "p": "cc",
    "id": "cc-DSAMONDAY032",
@@ -108,6 +98,16 @@
    "url": "https://www.hackerrank.com/contests/hackerrank-orchestrate-december26",
    "rated": false,
    "div": "other"
+  },
+  {
+   "p": "lc",
+   "id": "lc-weekly-contest-532",
+   "name": "Weekly Contest 532",
+   "start": "2026-12-13T02:30:00.000Z",
+   "dur": 90,
+   "url": "https://leetcode.com/contest/weekly-contest-532",
+   "rated": true,
+   "div": "weekly"
   },
   {
    "p": "ac",
