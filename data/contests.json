@@ -1,54 +1,34 @@
 {
  "v": 1,
- "fetchedAt": "2026-12-08T02:14:29.632Z",
+ "fetchedAt": "2026-12-08T18:41:55.967Z",
  "sources": {
   "cf": {
    "ok": true,
-   "n": 6,
-   "at": "2026-12-08T02:14:29.632Z"
+   "n": 4,
+   "at": "2026-12-08T18:41:55.967Z"
   },
   "lc": {
    "ok": true,
    "n": 1,
-   "at": "2026-12-08T02:14:29.632Z"
+   "at": "2026-12-08T18:41:55.967Z"
   },
   "cc": {
    "ok": true,
    "n": 5,
-   "at": "2026-12-08T02:14:29.632Z"
+   "at": "2026-12-08T18:41:55.967Z"
   },
   "ac": {
    "ok": true,
    "n": 6,
-   "at": "2026-12-08T02:14:29.632Z"
+   "at": "2026-12-08T18:41:55.967Z"
   },
   "hr": {
    "ok": true,
    "n": 1,
-   "at": "2026-12-08T02:14:29.632Z"
+   "at": "2026-12-08T18:41:55.967Z"
   }
  },
  "contests": [
-  {
-   "p": "cf",
-   "id": "cf2291",
-   "name": "ICPC 2026 Online Challenge 2 powered by Huawei",
-   "start": "2026-12-08T11:00:00.000Z",
-   "dur": 20160,
-   "url": "https://codeforces.com/contests/2291",
-   "rated": true,
-   "div": "other"
-  },
-  {
-   "p": "cf",
-   "id": "cf2282",
-   "name": "Kotlin Heroes: Episode 15",
-   "start": "2026-12-08T14:35:00.000Z",
-   "dur": 150,
-   "url": "https://codeforces.com/contests/2282",
-   "rated": false,
-   "div": "other"
-  },
   {
    "p": "cc",
    "id": "cc-START268",
