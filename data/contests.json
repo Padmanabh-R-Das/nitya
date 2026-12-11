@@ -1,43 +1,43 @@
 {
  "v": 1,
- "fetchedAt": "2026-12-10T03:17:01.267Z",
+ "fetchedAt": "2026-12-11T15:19:58.188Z",
  "sources": {
   "cf": {
    "ok": true,
-   "n": 4,
-   "at": "2026-12-10T03:17:01.267Z"
+   "n": 3,
+   "at": "2026-12-11T15:19:58.188Z"
   },
   "lc": {
    "ok": true,
    "n": 1,
-   "at": "2026-12-10T03:17:01.267Z"
+   "at": "2026-12-11T15:19:58.188Z"
   },
   "cc": {
    "ok": true,
-   "n": 4,
-   "at": "2026-12-10T03:17:01.267Z"
+   "n": 5,
+   "at": "2026-12-11T15:19:58.188Z"
   },
   "ac": {
    "ok": true,
-   "n": 7,
-   "at": "2026-12-10T03:17:01.267Z"
+   "n": 9,
+   "at": "2026-12-11T15:19:58.188Z"
   },
   "hr": {
    "ok": true,
    "n": 1,
-   "at": "2026-12-10T03:17:01.267Z"
+   "at": "2026-12-11T15:19:58.188Z"
   }
  },
  "contests": [
   {
-   "p": "cf",
-   "id": "cf2295",
-   "name": "Codeforces Round 1140 (Div. 3)",
-   "start": "2026-12-11T14:35:00.000Z",
-   "dur": 135,
-   "url": "https://codeforces.com/contests/2295",
-   "rated": true,
-   "div": 3
+   "p": "ac",
+   "id": "ac-future-contest-2027-final-open",
+   "name": "HACK TO THE FUTURE 2027 10回目記念特別本選 オープンコンテスト",
+   "start": "2026-12-12T01:30:00.000Z",
+   "dur": 360,
+   "url": "https://atcoder.jp/contests/future-contest-2027-final-open",
+   "rated": false,
+   "div": "fut"
   },
   {
    "p": "ac",
@@ -88,6 +88,16 @@
    "url": "https://atcoder.jp/contests/agc080",
    "rated": true,
    "div": "agc"
+  },
+  {
+   "p": "cc",
+   "id": "cc-DSAMONDAY033",
+   "name": "Monday Munch - DSA Challenge 033 (Rated)",
+   "start": "2026-12-14T13:30:00.000Z",
+   "dur": 180,
+   "url": "https://www.codechef.com/DSAMONDAY033",
+   "rated": true,
+   "div": "other"
   },
   {
    "p": "cf",
@@ -198,6 +208,16 @@
    "url": "https://www.codechef.com/START272",
    "rated": true,
    "div": "starters"
+  },
+  {
+   "p": "ac",
+   "id": "ac-arc235",
+   "name": "ALGO ARTIS Programming Contest 2027 January（AtCoder Regular Contest-- 235）",
+   "start": "2027-01-10T12:00:00.000Z",
+   "dur": 120,
+   "url": "https://atcoder.jp/contests/arc235",
+   "rated": true,
+   "div": "arc"
   }
  ]
 }
