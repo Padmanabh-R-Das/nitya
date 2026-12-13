@@ -1,54 +1,34 @@
 {
  "v": 1,
- "fetchedAt": "2026-12-13T04:37:15.148Z",
+ "fetchedAt": "2026-12-13T21:52:56.999Z",
  "sources": {
   "cf": {
    "ok": true,
    "n": 3,
-   "at": "2026-12-13T04:37:15.148Z"
+   "at": "2026-12-13T21:52:56.999Z"
   },
   "lc": {
    "ok": true,
    "n": 2,
-   "at": "2026-12-13T04:37:15.148Z"
+   "at": "2026-12-13T21:52:56.999Z"
   },
   "cc": {
    "ok": true,
    "n": 5,
-   "at": "2026-12-13T04:37:15.148Z"
+   "at": "2026-12-13T21:52:56.999Z"
   },
   "ac": {
    "ok": true,
    "n": 7,
-   "at": "2026-12-13T04:37:15.148Z"
+   "at": "2026-12-13T21:52:56.999Z"
   },
   "hr": {
    "ok": true,
    "n": 0,
-   "at": "2026-12-13T04:37:15.148Z"
+   "at": "2026-12-13T21:52:56.999Z"
   }
  },
  "contests": [
-  {
-   "p": "cf",
-   "id": "cf2296",
-   "name": "2026-2027 ICPC, NERC, Northern Eurasia Finals (Unrated, Online Mirror, ICPC Rules, Teams Preferred)",
-   "start": "2026-12-13T08:05:00.000Z",
-   "dur": 300,
-   "url": "https://codeforces.com/contests/2296",
-   "rated": false,
-   "div": "other"
-  },
-  {
-   "p": "ac",
-   "id": "ac-agc080",
-   "name": "AtCoder Grand Contest 080",
-   "start": "2026-12-13T12:00:00.000Z",
-   "dur": 180,
-   "url": "https://atcoder.jp/contests/agc080",
-   "rated": true,
-   "div": "agc"
-  },
   {
    "p": "cc",
    "id": "cc-DSAMONDAY033",
@@ -72,7 +52,7 @@
   {
    "p": "cf",
    "id": "cf2297",
-   "name": "Codeforces Round (Div. 2)",
+   "name": "Codeforces Round 1141 (Div. 2)",
    "start": "2026-12-15T14:35:00.000Z",
    "dur": 120,
    "url": "https://codeforces.com/contests/2297",
@@ -118,6 +98,16 @@
    "url": "https://atcoder.jp/contests/abc489",
    "rated": true,
    "div": "abc"
+  },
+  {
+   "p": "cf",
+   "id": "cf2298",
+   "name": "Codeforces Round 1142 (Div. 3)",
+   "start": "2026-12-22T14:35:00.000Z",
+   "dur": 135,
+   "url": "https://codeforces.com/contests/2298",
+   "rated": true,
+   "div": 3
   },
   {
    "p": "cc",
@@ -198,6 +188,16 @@
    "url": "https://atcoder.jp/contests/arc235",
    "rated": true,
    "div": "arc"
+  },
+  {
+   "p": "ac",
+   "id": "ac-agc082",
+   "name": "AtCoder Grand Contest 082",
+   "start": "2027-01-17T12:00:00.000Z",
+   "dur": 180,
+   "url": "https://atcoder.jp/contests/agc082",
+   "rated": true,
+   "div": "agc"
   }
  ]
 }
