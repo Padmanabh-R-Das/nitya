@@ -1,64 +1,34 @@
 {
  "v": 1,
- "fetchedAt": "2026-12-12T09:43:25.669Z",
+ "fetchedAt": "2026-12-13T04:37:15.148Z",
  "sources": {
   "cf": {
    "ok": true,
    "n": 3,
-   "at": "2026-12-12T09:43:25.669Z"
+   "at": "2026-12-13T04:37:15.148Z"
   },
   "lc": {
    "ok": true,
-   "n": 1,
-   "at": "2026-12-12T09:43:25.669Z"
+   "n": 2,
+   "at": "2026-12-13T04:37:15.148Z"
   },
   "cc": {
    "ok": true,
    "n": 5,
-   "at": "2026-12-12T09:43:25.669Z"
+   "at": "2026-12-13T04:37:15.148Z"
   },
   "ac": {
    "ok": true,
-   "n": 8,
-   "at": "2026-12-12T09:43:25.669Z"
+   "n": 7,
+   "at": "2026-12-13T04:37:15.148Z"
   },
   "hr": {
    "ok": true,
-   "n": 1,
-   "at": "2026-12-12T09:43:25.669Z"
+   "n": 0,
+   "at": "2026-12-13T04:37:15.148Z"
   }
  },
  "contests": [
-  {
-   "p": "ac",
-   "id": "ac-abc488",
-   "name": "AtCoder Beginner Contest 488",
-   "start": "2026-12-12T12:00:00.000Z",
-   "dur": 100,
-   "url": "https://atcoder.jp/contests/abc488",
-   "rated": true,
-   "div": "abc"
-  },
-  {
-   "p": "hr",
-   "id": "hr-hackerrank-orchestrate-december26",
-   "name": "Orchestrate December'26",
-   "start": "2026-12-12T12:30:00.000Z",
-   "dur": 1440,
-   "url": "https://www.hackerrank.com/contests/hackerrank-orchestrate-december26",
-   "rated": false,
-   "div": "other"
-  },
-  {
-   "p": "lc",
-   "id": "lc-weekly-contest-532",
-   "name": "Weekly Contest 532",
-   "start": "2026-12-13T02:30:00.000Z",
-   "dur": 90,
-   "url": "https://leetcode.com/contest/weekly-contest-532",
-   "rated": true,
-   "div": "weekly"
-  },
   {
    "p": "cf",
    "id": "cf2296",
@@ -118,6 +88,26 @@
    "url": "https://www.codechef.com/START269",
    "rated": true,
    "div": "starters"
+  },
+  {
+   "p": "lc",
+   "id": "lc-biweekly-contest-198",
+   "name": "Biweekly Contest 198",
+   "start": "2026-12-19T14:30:00.000Z",
+   "dur": 90,
+   "url": "https://leetcode.com/contest/biweekly-contest-198",
+   "rated": true,
+   "div": "biweekly"
+  },
+  {
+   "p": "lc",
+   "id": "lc-weekly-contest-533",
+   "name": "Weekly Contest 533",
+   "start": "2026-12-20T02:30:00.000Z",
+   "dur": 90,
+   "url": "https://leetcode.com/contest/weekly-contest-533",
+   "rated": true,
+   "div": "weekly"
   },
   {
    "p": "ac",
