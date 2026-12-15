@@ -1,44 +1,34 @@
 {
  "v": 1,
- "fetchedAt": "2026-12-14T14:25:35.452Z",
+ "fetchedAt": "2026-12-15T14:06:11.219Z",
  "sources": {
   "cf": {
    "ok": true,
    "n": 3,
-   "at": "2026-12-14T14:25:35.452Z"
+   "at": "2026-12-15T14:06:11.219Z"
   },
   "lc": {
    "ok": true,
    "n": 2,
-   "at": "2026-12-14T14:25:35.452Z"
+   "at": "2026-12-15T14:06:11.219Z"
   },
   "cc": {
    "ok": true,
    "n": 4,
-   "at": "2026-12-14T14:25:35.452Z"
+   "at": "2026-12-15T14:06:11.219Z"
   },
   "ac": {
    "ok": true,
-   "n": 7,
-   "at": "2026-12-14T14:25:35.452Z"
+   "n": 8,
+   "at": "2026-12-15T14:06:11.219Z"
   },
   "hr": {
    "ok": true,
    "n": 0,
-   "at": "2026-12-14T14:25:35.452Z"
+   "at": "2026-12-15T14:06:11.219Z"
   }
  },
  "contests": [
-  {
-   "p": "cf",
-   "id": "cf2293",
-   "name": "Educational Codeforces Round 197 (Rated for Div. 2)",
-   "start": "2026-12-14T14:35:00.000Z",
-   "dur": 120,
-   "url": "https://codeforces.com/contests/2293",
-   "rated": true,
-   "div": "edu"
-  },
   {
    "p": "cf",
    "id": "cf2297",
@@ -78,6 +68,16 @@
    "url": "https://leetcode.com/contest/weekly-contest-533",
    "rated": true,
    "div": "weekly"
+  },
+  {
+   "p": "cf",
+   "id": "cf2299",
+   "name": "2026-2027 ICPC, SWERC (Unrated, Online Mirror, ICPC Rules, Teams Preferred)",
+   "start": "2026-12-20T09:05:00.000Z",
+   "dur": 300,
+   "url": "https://codeforces.com/contests/2299",
+   "rated": false,
+   "div": "other"
   },
   {
    "p": "ac",
@@ -152,7 +152,7 @@
   {
    "p": "ac",
    "id": "ac-abc491",
-   "name": "AtCoder Beginner Contest 491",
+   "name": "AtCoder Beginner Contest 491 (Promotion of Engineer Guild Fes)",
    "start": "2027-01-02T12:00:00.000Z",
    "dur": 100,
    "url": "https://atcoder.jp/contests/abc491",
@@ -168,6 +168,16 @@
    "url": "https://www.codechef.com/START272",
    "rated": true,
    "div": "starters"
+  },
+  {
+   "p": "ac",
+   "id": "ac-abc492",
+   "name": "AtCoder Beginner Contest 492 (Promotion of Engineer Guild Fes)",
+   "start": "2027-01-09T12:00:00.000Z",
+   "dur": 100,
+   "url": "https://atcoder.jp/contests/abc492",
+   "rated": true,
+   "div": "abc"
   },
   {
    "p": "ac",
